@@ -1,0 +1,6 @@
+{
+  "name": "Nexo — Plataforma de Operaciones e Inventario",
+  "description": "Sistema contemporáneo de operaciones, gestión inteligente de inventario y punto de venta para PYMEs con análisis visual en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
